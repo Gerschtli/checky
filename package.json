@@ -29,7 +29,7 @@
 		"@sveltejs/load-config": "^0.2.2",
 		"@sveltejs/vite-plugin-svelte": "^7.1.2",
 		"@tailwindcss/vite": "^4.1.18",
-		"@trivago/prettier-plugin-sort-imports": "^6.0.0",
+		"@trivago/prettier-plugin-sort-imports": "^7.0.0",
 		"@types/better-sqlite3": "^9.0.0",
 		"@types/node": "^26.0.0",
 		"daisyui": "^5.5.14",
